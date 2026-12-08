@@ -24,15 +24,15 @@ Users and admins tune the keyboard with the real keyboard right on screen. Setti
 At home in warehouses, shops and field service. 
 Designed with scanners, keypads and gloves in mind, and fast on older Oreo-era handhelds.
 
-    Works alongside keypads and scanners
-    The soft keyboard stays available on devices with a physical keypad, and DataWedge or other wedge keystrokes pass through untouched.
-    Numbers for number fields
-    Number, phone, date and time fields open on the keypad, even when it isn't one of your panels.
-    Terminal, RDP and Citrix
-    A key-event input mode for terminal emulators and legacy web WMS apps, plus F1 to F12, Esc, Tab and arrows.
-    Any Android keycode
-    Custom keys can send any keycode, for example to trigger the scanner or an app shortcut.
-    Gloves and bright light
-    Large and extra-large key sizes, a fixed key height and a high-contrast theme.
-    Works before first unlock
-    Settings live in device-protected storage, so the keyboard also works on lock-screen PIN fields.
+## Works alongside keypads and scanners
+The soft keyboard stays available on devices with a physical keypad, and DataWedge or other wedge keystrokes pass through untouched.
+### Numbers for number fields
+Number, phone, date and time fields open on the keypad, even when it isn't one of your panels.
+### Terminal, RDP and Citrix
+A key-event input mode for terminal emulators and legacy web WMS apps, plus F1 to F12, Esc, Tab and arrows.
+### Any Android keycode
+Custom keys can send any keycode, for example to trigger the scanner or an app shortcut.
+### Gloves and bright light
+Large and extra-large key sizes, a fixed key height and a high-contrast theme.
+### Works before first unlock
+Settings live in device-protected storage, so the keyboard also works on lock-screen PIN fields.
