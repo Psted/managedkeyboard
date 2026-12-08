@@ -1,5 +1,6 @@
 # Managed Keyboard
 A simple, private but highly configurable business enterprise keyboard for Android and MDM's
+![hero](og.png)
 
 ManagedKeyboard types letters, digits, characters and actions, and nothing more. You decide how it looks and works, and deploy it to every Zebra, Honeywell, Datalogic, Panasonic, Samsung, Pixel or any other Android device from your MDM. 
 
@@ -36,3 +37,8 @@ Custom keys can send any keycode, for example to trigger the scanner or an app s
 Large and extra-large key sizes, a fixed key height and a high-contrast theme.
 ### Works before first unlock
 Settings live in device-protected storage, so the keyboard also works on lock-screen PIN fields.
+
+# Screenshots:
+![phone](phone-2.webp)
+![tablet](tablet-4.webp)
+![poster](video-poster.webp)
